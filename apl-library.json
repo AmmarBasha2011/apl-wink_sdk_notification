@@ -3,7 +3,7 @@
  "package": "wink_sdk_notification",
  "version": "1.0.0",
  "title": "مكتبة wink_sdk_notification للغة APL",
- "description": "مكتبة wink_sdk_notification للغة APL. كلمات عربية للغة APL تلف حزمة wink_sdk_notification.",
+ "description": "إرسال الإشعارات عبر واجهة Wink بأسماء عربية: القوالب والاستجابات.",
  "entry": "wink_sdk_notification_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
