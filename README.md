@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة wink_sdk_notification للغة APL
 
 مكتبة wink_sdk_notification للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wink_sdk_notification`.
